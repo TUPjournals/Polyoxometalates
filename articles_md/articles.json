@@ -1,5 +1,80 @@
 [
   {
+    "doi": "10.26599/POM.2026.9140156",
+    "title": "Silverton-type polyoxometalate-derived electrocatalyst for efficient hydrogen evolution in acidic and alkaline media",
+    "authors": [
+      {
+        "name": "Pingfan Wu"
+      },
+      {
+        "name": "Xiao Feng"
+      },
+      {
+        "name": "Sizhan Shu"
+      },
+      {
+        "name": "Shuxin Zhang"
+      },
+      {
+        "name": "Yuhan Li"
+      },
+      {
+        "name": "Yujiao Huang"
+      },
+      {
+        "name": "Shengyang Ou"
+      },
+      {
+        "name": "Jun Sun"
+      },
+      {
+        "name": "Qiaoshun Chen"
+      }
+    ],
+    "affiliations": [
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei Longzhong Lab, Xiangyang 441000, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China",
+      "Hubei University of Technology, Institute of Polyoxometalate-Based Materials, Hubei Provincial Key Laboratory of Green Materials for Light Industry, New Materials and Green Manufacturing Talent Introduction and Innovation Demonstration Base, Wuhan 430068, China"
+    ],
+    "keywords": [
+      "hydrogen evolution reaction (HER)",
+      "atomic doping",
+      "polyoxometalates",
+      "MoS2",
+      "electrocatalysis",
+      "density functional theory (DFT)"
+    ],
+    "abstract": "Highly efficient and durable nonnoble-metal electrocatalysts for the hydrogen evolution reaction (HER) are essential for large-scale green hydrogen production. In this work, a trimetallic polyoxometalate precursor, H2[Co(NH3)6]2[CeMo12O42], was synthesized via polyoxometalate self-assembly. Subsequently, a Co,Ce-codoped MoS2 electrocatalyst (Co,Ce-MoS2@CC) was grown in situ on carbon cloth (CC) through one-step hydrothermal sulfidation. This precursor strategy effectively avoids phase separation and interfacial mismatch—the two major drawbacks of conventional doping routes. Experimental results combined with density functional theory calculations revealed that Ce3+/Ce4+ redox pairs modulate the interfacial charge distribution in the catalyst. Doped Co species serve as electron acceptors to counterbalance the electron enrichment induced by Ce, optimizing HER kinetics and the adsorption/desorption free energies of reaction intermediates. In 1.0 M KOH, the optimized Co,Ce-MoS2@CC requires an overpotential of only 58 mV to deliver 10 mA·cm−, and 118 mV in 0.5 M H2SO4. It maintains stable performance over 72 h at a current density of 100 mA·cm−2 in both alkaline and acidic electrolytes. This work proposes a polyoxometalate precursor-mediated Co,Ce-codoping strategy, offering a promising route for the scalable fabrication of high-performance, nonnoble-metal MoS2 electrocatalysts for the HER.",
+    "volume": "5",
+    "issue": "4",
+    "firstpage": "9140156",
+    "lastpage": "",
+    "year": "2026",
+    "publication_date": "2026/12/1",
+    "online_date": "2026/10/13",
+    "received": "13 June 2026",
+    "revised": "07 August 2026",
+    "accepted": "24 August 2026",
+    "type": "Research Article",
+    "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140156",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140156.pdf",
+    "internal_id": "",
+    "publisher": "清华大学出版社",
+    "issn": "2957-9821",
+    "language": "en",
+    "research_area": [
+      "Application in the field of energy",
+      "Application in the field of catalysis"
+    ]
+  },
+  {
     "doi": "10.26599/POM.2026.9140152",
     "title": "Ligand isomerism-enabled supramolecular nanoconfinement in {P4Mo6} frameworks for efficient Grotthuss-type proton transfer",
     "authors": [
@@ -201,6 +276,69 @@
     ]
   },
   {
+    "doi": "10.26599/POM.2026.9140146",
+    "title": "POM@MOF and POM@COF composites: Emerging platforms for the synergistic catalytic oxidation of sulfur-containing compounds",
+    "authors": [
+      {
+        "name": "Yanhong Chen"
+      },
+      {
+        "name": "Shenzhen Chang"
+      },
+      {
+        "name": "Junwei Zhao"
+      }
+    ],
+    "affiliations": [
+      "Key Laboratory of Electrochemical Energy Storage and Energy Conversion of Hainan Province,Hainan,CHINA",
+      "College of Chemistry and Chemical Engineering,Hainan,CHINA",
+      "Hainan Normal University,Haikou,Hainan,CHINA",
+      "Key Laboratory of Electrochemical Energy Storage and Energy Conversion Materials of Haikou,Hainan,CHINA",
+      "College of Chemistry and Chemical Engineering,Hainan,CHINA",
+      "Hainan Normal University,Haikou,Hainan,CHINA",
+      "State Key Laboratory of Inorganic Synthesis and Preparative Chemistry,Jilin,CHINA",
+      "College of Chemistry,Jilin,CHINA",
+      "Jilin University,Changchun,Jilin,CHINA",
+      "Henan Key Laboratory of Polyoxometalate Chemistry,CHINA",
+      "College of Chemistry and Molecular Sciences,CHINA",
+      "Henan University, 475004,CHINA",
+      "Key Laboratory of Advanced Materials of Tropical Island Resources of Ministry of Education,School of Chemistry and Chemical Engineering, Hainan University",
+      "Henan Key Laboratory of Polyoxometalate Chemistry,CHINA",
+      "College of Chemistry and Molecular Sciences,CHINA",
+      "Henan University, 475004,CHINA"
+    ],
+    "keywords": [
+      "polyoxometalates (POMs)",
+      "metal–organic frameworks (MOFs)",
+      "covalent organic frameworks (COFs)",
+      "sulfide oxidation",
+      "heterogeneous catalysis",
+      "synergistic catalysis"
+    ],
+    "abstract": "Polyoxometalates (POMs)—well-defined anionic metal–oxygen clusters with tunable redox activity, high acidity, and structural robustness—are promising molecular catalytic units for the selective catalytic oxidation of sulfur-containing compounds, which has broad implications in biomedicine, environmental remediation, and chemical defense. However, the practical use of POMs is frequently hampered by their aggregation and limited recoverability, particularly in polar media. Porous framework materials—metal–organic frameworks (MOFs) and covalent organic frameworks (COFs)—provide structurally precise modular scaffolds for the spatial confinement and stabilization of POMs. The formation of host–guest composites via encapsulation within framework cavities or channel walls not only suppresses POM degradation and leaching but also synergistically enhances active-site accessibility, substrate diffusion and orientation, and interfacial charge transfer kinetics. Existing reviews predominantly focus on single host systems or specific applications (e.g., oxidative fuel desulfurization), failing to systematically encompass all three core research fields. To bridge this gap, the present review comprehensively summarizes recent advances in the use of POM@MOF and POM@COF composites in bioactive sulfide synthesis, fuel desulfurization, and chemical warfare agent decomposition. Correlations between host–guest interactions and catalytic performance, stability, and reaction mechanisms are discussed, and future development directions are prospected to facilitate industrial applications.",
+    "volume": "5",
+    "issue": "4",
+    "firstpage": "9140146",
+    "lastpage": "",
+    "year": "2026",
+    "publication_date": "2026/12/1",
+    "online_date": "2026/10/23",
+    "received": "22 May 2026",
+    "revised": "19 June 2026",
+    "accepted": "30 June 2026",
+    "type": "Review",
+    "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140146",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140146.pdf",
+    "internal_id": "",
+    "publisher": "清华大学出版社",
+    "issn": "2957-9821",
+    "language": "en",
+    "research_area": [
+      "Application in the field of catalysis",
+      "Functional materials"
+    ]
+  },
+  {
     "doi": "10.26599/POM.2026.9140145",
     "title": "Reversible photochromism and tunable luminescence switching in lanthanide-polyoxotungstate-agarose composite films",
     "authors": [
@@ -318,6 +456,81 @@
     "research_area": [
       "Functional materials",
       "Devices"
+    ]
+  },
+  {
+    "doi": "10.26599/POM.2026.9140143",
+    "title": "Atomically precise AgCu nanoclusters as efficient electrocatalysts for CO2 reduction, nitrate reduction, and C–N bond formation",
+    "authors": [
+      {
+        "name": "Yu Chen"
+      },
+      {
+        "name": "Frank Liang"
+      },
+      {
+        "name": "Lubing Qin"
+      },
+      {
+        "name": "Yingwei Li"
+      },
+      {
+        "name": "Zhenghua Tang"
+      }
+    ],
+    "affiliations": [
+      "New Energy Research Institute,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA",
+      "Guangzhou Higher Education Mega Centre,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA",
+      "Department of Chemistry,UNITED STATES",
+      "University of Hawaii at Manoa,UNITED STATES",
+      "New Energy Research Institute,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA",
+      "Guangzhou Higher Education Mega Centre,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA",
+      "Department of Chemistry,UNITED STATES",
+      "University of Hawaii at Manoa,UNITED STATES",
+      "New Energy Research Institute,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA",
+      "Guangzhou Higher Education Mega Centre,CHINA",
+      "School of Environment and Energy,CHINA",
+      "South China University of Technology,CHINA"
+    ],
+    "keywords": [
+      "atomically precise AgCu nanoclusters",
+      "electrocatalysis",
+      "synergistic effect",
+      "CO2 reduction reaction",
+      "nitrate reduction",
+      "C–N coupling"
+    ],
+    "abstract": "The advent of atomically precise metal nanoclusters (NCs) has effectively bridged the gap between single-atom and conventional nanoparticle catalysts. Metal NCs have been widely used as highly efficient electrocatalysts, offering an ideal platform for probing catalytic mechanisms at the atomic level, as all atoms, from the metal core to surface ligands, are clearly resolved. Bimetallic NCs usually exhibit better catalytic performance than their monometallic counterparts because of the synergistic catalytic effect. Among them, AgCu NCs stand out as promising model catalysts owing to their relatively low cost compared with Au, Pt, and Pd, rich structural diversity, and broad spectrum of catalytic applications. These attributes render them not only exemplary model catalysts for fundamental research but also highly promising electrocatalysts for complex reactions that can generate highly valuable chemicals. This review provides a comprehensive overview of recent advances in the structure and electrocatalytic applications of atomically precise AgCu NCs. First, structurally defined archetypes are summarized, and then their exemplary performance in key electrocatalytic processes, including carbon dioxide reduction, nitrate reduction, and C–N bond formation, is discussed, with a focus on the unique synergistic role of the bimetallic structure in enhancing activity, selectivity, and stability. Finally, pathways for the rational design of electrocatalysts based on next-generation AgCu NCs for sustainable energy development and the synthesis of valuable chemicals are outlined.",
+    "volume": "5",
+    "issue": "4",
+    "firstpage": "9140143",
+    "lastpage": "",
+    "year": "2026",
+    "publication_date": "2026/12/1",
+    "online_date": "2026/8/21",
+    "received": "01 April 2026",
+    "revised": "19 May 2026",
+    "accepted": "10 June 2026",
+    "type": "Review",
+    "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140143",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140143.pdf",
+    "internal_id": "",
+    "publisher": "清华大学出版社",
+    "issn": "2957-9821",
+    "language": "en",
+    "research_area": [
+      "Application in the field of catalysis",
+      "Application in the field of energy"
     ]
   },
   {
@@ -912,6 +1125,78 @@
     "language": "en",
     "research_area": [
       "Synthesis, characterization and manipulation"
+    ]
+  },
+  {
+    "doi": "10.26599/POM.2026.9140130",
+    "title": "Polyoxometalate catalysts for the selective transformation of lignocellulosic biomass: Lignin depolymerization and furan derivative valorization",
+    "authors": [
+      {
+        "name": "Peixuan Zhang"
+      },
+      {
+        "name": "Peng Lei"
+      },
+      {
+        "name": "Jie Li"
+      },
+      {
+        "name": "Weijie Geng"
+      },
+      {
+        "name": "Yingnan Chi"
+      },
+      {
+        "name": "Changwen Hu"
+      }
+    ],
+    "affiliations": [
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA",
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA",
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA",
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA",
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA",
+      "Key Laboratory of Cluster Science of Ministry of Education,CHINA",
+      "School of Chemistry and Chemical Engineering,CHINA",
+      "Beijing Institute of Technology, 100081,CHINA"
+    ],
+    "keywords": [
+      "polyoxometalate catalysis",
+      "lignocellulosic biomass valorization",
+      "lignin depolymerization",
+      "furfural",
+      "5-hydroxymethylfurfural"
+    ],
+    "abstract": "Efficient utilization of lignocellulosic biomass, which consists of lignin, cellulose, and hemicellulose and is a major renewable resource, is central to green and sustainable chemistry. Polyoxometalates (POMs) have emerged as versatile catalysts for biomass valorization owing to their tunable Brønsted acidity/basicity, redox properties, and unique electron/proton storage capability. This review highlights recent advances in POM-catalyzed lignocellulosic biomass conversion, focusing on lignin depolymerization and the selective conversion of hemicellulose- and cellulose-derived platform compounds, namely furfural (FF) and 5-hydroxymethylfurfural (HMF). We systematically discuss the catalytic roles of different POM families (classical POMs and their cation-modified derivatives, supported POM materials, and structurally novel POM architectures) in lignin depolymerization and examine the selective redox transformations involved in FF and HMF valorization. Moreover, we show how the properties of POM catalysts govern reaction pathways, product selectivity, and reaction mechanisms under thermal, photocatalytic, and electrocatalytic conditions and discuss the challenges and future opportunities for biomass valorization using POM-based catalytic systems.",
+    "volume": "5",
+    "issue": "3",
+    "firstpage": "9140130",
+    "lastpage": "",
+    "year": "2026",
+    "publication_date": "2026/9/1",
+    "online_date": "2026/4/30",
+    "received": "02 February 2026",
+    "revised": "13 March 2026",
+    "accepted": "31 March 2026",
+    "type": "Review",
+    "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140130",
+    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140130.pdf",
+    "internal_id": "",
+    "publisher": "清华大学出版社",
+    "issn": "2957-9821",
+    "language": "en",
+    "research_area": [
+      "Application in the field of catalysis"
     ]
   },
   {
