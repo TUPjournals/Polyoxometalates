@@ -719,7 +719,7 @@
     "received": "10 April 2026",
     "revised": "13 May 2026",
     "accepted": "01 June 2026",
-    "type": "Research Article",
+    "type": "Highlight",
     "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140140",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140140.pdf",
     "internal_id": "",
@@ -1252,93 +1252,6 @@
     ]
   },
   {
-    "doi": "10.26599/POM.2026.9140134",
-    "title": "Erratum to: From intermediate capture to functional cluster construction: Synthesis of silver clusters and their Br−/I− sensing applications",
-    "authors": [
-      {
-        "name": "Zhixun Zhang"
-      },
-      {
-        "name": "Juefei Dai"
-      },
-      {
-        "name": "Cheng-Cheng Feng"
-      },
-      {
-        "name": "Chuanhua Shi"
-      },
-      {
-        "name": "Lebing Zhou"
-      },
-      {
-        "name": "Xianyong Yu"
-      },
-      {
-        "name": "Chao Yang"
-      },
-      {
-        "name": "Xueji Zhang"
-      },
-      {
-        "name": "Huayan Yang"
-      }
-    ],
-    "affiliations": [
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Key Laboratory of Theoretical Organic Chemistry and Functional Molecules,Hunan University of Science & Technology",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Key Laboratory of Theoretical Organic Chemistry and Functional Molecules,Hunan University of Science & Technology",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA",
-      "Shenzhen Key Laboratory of Nano-Biosensing Technology,CHINA",
-      "Shenzhen University Medical School,CHINA",
-      "Shenzhen University, 518060,CHINA"
-    ],
-    "keywords": [
-      "silver nanoclusters",
-      "aggregation-induced redshift",
-      "halide ion sensing",
-      "near-infrared fluorescence",
-      "ligand-controlled synthesis"
-    ],
-    "abstract": "",
-    "volume": "5",
-    "issue": "2",
-    "firstpage": "9140134",
-    "lastpage": "",
-    "year": "2026",
-    "publication_date": "2026/6/1",
-    "online_date": "2026/5/11",
-    "received": "",
-    "revised": "",
-    "accepted": "",
-    "type": "Research Article",
-    "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140134",
-    "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140134.pdf",
-    "internal_id": "",
-    "publisher": "清华大学出版社",
-    "issn": "2957-9821",
-    "language": "en",
-    "research_area": [
-      "Synthesis, characterization and manipulation",
-      "Functional materials"
-    ]
-  },
-  {
     "doi": "10.26599/POM.2026.9140132",
     "title": "Analytical ultracentrifugation for studying molecular cluster solutions",
     "authors": [
@@ -1387,7 +1300,7 @@
     "received": "14 March 2026",
     "revised": "17 April 2026",
     "accepted": "21 April 2026",
-    "type": "Research Article",
+    "type": "Mini Review",
     "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140132",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140132.pdf",
     "internal_id": "",
@@ -1440,7 +1353,7 @@
     "received": "07 January 2026",
     "revised": "26 February 2026",
     "accepted": "26 February 2026",
-    "type": "Research Article",
+    "type": "Highlight",
     "url": "https://www.sciopen.com/article/10.26599/POM.2026.9140127",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2026.9140127.pdf",
     "internal_id": "",
@@ -6221,7 +6134,7 @@
     "received": "25 November 2023",
     "revised": "15 January 2024",
     "accepted": "23 January 2024",
-    "type": "Research Article",
+    "type": "Highlight",
     "url": "https://www.sciopen.com/article/10.26599/POM.2024.9140058",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2024.9140058.pdf",
     "internal_id": "",
@@ -6979,7 +6892,7 @@
     "received": "06 August 2023",
     "revised": "15 September 2023",
     "accepted": "28 September 2023",
-    "type": "Research Article",
+    "type": "Mini Review",
     "url": "https://www.sciopen.com/article/10.26599/POM.2023.9140040",
     "pdf": "https://www.sciopen.com/local/article_pdf/10.26599/POM.2023.9140040.pdf",
     "internal_id": "",
